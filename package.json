@@ -1,0 +1,19 @@
+{
+  "name": "assignment2-gazymbekov",
+  "version": "1.0.0",
+  "description": "Contacts JSON API with Express 5 and MVC (Web Technologies 2, Assignment 2, variant 8)",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "author": "Rustem Gazymbekov",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
